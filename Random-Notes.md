@@ -6,10 +6,11 @@
 
 > GETSED_RESP: { "version": 37, "batteryMv": 3686, "panelMv": 3364, "uptimeSeconds": 51718, "bootCount": 15, "sleepCount": 0, "rxPacketCount": 41, "badRxPacketCount": 0, "wrongNodeRxPacketCount": 134, "badRouteCount": 0}
 
-
 Setting up a simple web server:
 
+    ssh -i Birdhouse-2022-04-16.pem ec2-user@logger.lora-birdhouse.net
+    sudo yum install -y nc
     while : ; do ( echo -ne "HTTP/1.1 200 OK\r\n" ; cat index.html; ) | nc -l 8080 ; done
 
 
-    ssh -i Birdhouse-2022-04-16.pem ec2-user@logger.lora-birdhouse.net   
+   
