@@ -35,6 +35,11 @@ Pings the designated station.  A ping response will be send back.
 
 Same as above, a short abbreviation to save typing.
 
+### sendedr \<numeric-address\> 
+
+Sends a request for the Station Engineering Data packet to the designated station.  The resulting data will be returned.  Here is an example of what the response looks like:
+
+    GETSED_RESP: { "version": 37, "batteryMv": 3738, "panelMv": 0, "uptimeSeconds": 11026, "bootCount": 15, "sleepCount": 0, "rxPacketCount": 33, "badRxPacketCount": 0, "wrongNodeRxPacketCount": 118, "badRouteCount": 0}
 
 
 
