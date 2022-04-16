@@ -23,7 +23,7 @@ Clone the repo for the main sketch from the GitHub:
 
         git clone https://github.com/brucemack/WARS-Birdhouse.git
 
-Open the sketch in the Arduino IDE.  It is located in the WARS-Birdhouse/fw/station folder.
+Open the sketch in the Arduino IDE.  It is located at WARS-Birdhouse/fw/station/station.ino.
 
 Make sure these settings are chosen under the Tools menu:
 * Board: ESP32 Dev Module
