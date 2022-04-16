@@ -1,4 +1,5 @@
 # WARS LoRa Birdhouse Project
 
-* (Serial Commands)
+* [Serial Command Reference](Serial Command Reference)
+
 
