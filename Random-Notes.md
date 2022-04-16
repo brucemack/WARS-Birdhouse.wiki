@@ -10,3 +10,6 @@
 Setting up a simple web server:
 
     while : ; do ( echo -ne "HTTP/1.1 200 OK\r\n" ; cat index.html; ) | nc -l 8080 ; done
+
+
+    ssh -i Birdhouse-2022-04-16.pem ec2-user@logger.lora-birdhouse.net   
