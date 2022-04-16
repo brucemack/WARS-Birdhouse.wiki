@@ -23,7 +23,7 @@ put itself to sleep to avoid damaging the battery.
 
 Sends the text provided to the designated station.  Text must be quoted to avoid ambiguities with spaces.
 
-### t \<numeric-address\> "\<text>\"
+### t \<target-address\> "\<text>\"
 
 Same as above, a short abbreviation to save typing.
 
@@ -31,11 +31,11 @@ Same as above, a short abbreviation to save typing.
 
 Pings the designated station.  A ping response will be send back.
 
-### p \<numeric-address> 
+### p \<target-address> 
 
 Same as above, a short abbreviation to save typing.
 
-### sendedr \<numeric-address\> 
+### sendedr \<target-address\> 
 
 Sends a request for the Station Engineering Data packet to the designated station.  The resulting data will be returned.  Here is an example of what the response looks like:
 
@@ -43,11 +43,11 @@ Sends a request for the Station Engineering Data packet to the designated statio
     "sleepCount": 0, "rxPacketCount": 33, "badRxPacketCount": 0, "wrongNodeRxPacketCount": 118, 
     "badRouteCount": 0}
 
-### sendreset \<numeric-address\> \<passcode\>
+### sendreset \<target-address\> \<passcode\>
 
 Sends a reboot request to the designated station.
 
-### sendresetcounters \<numeric-address\> \<passcode\>
+### sendresetcounters \<target-address\> \<passcode\>
 
 Sends a diagnostic counter reset request to the designated station.
 
