@@ -1,6 +1,6 @@
 ## Station Configuration Commands
 
-### setaddr <numeric-address>
+### setaddr \<numeric-address\>
 
 Configures the address of the station.  This would generally be used as a one-time setup.
 
