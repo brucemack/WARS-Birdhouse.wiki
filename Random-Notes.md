@@ -2,3 +2,7 @@
 
 > GETSED_RESP: { "version": 37, "batteryMv": 3411, "panelMv": 3881, "uptimeSeconds": 232, "bootCount": 21, "sleepCount": 3, "rxPacketCount": 3, "badRxPacketCount": 0, "wrongNodeRxPacketCount": 0, "badRouteCount": 0}
 
+2022-04-16 08:47 Node 5
+
+> GETSED_RESP: { "version": 37, "batteryMv": 3686, "panelMv": 3364, "uptimeSeconds": 51718, "bootCount": 15, "sleepCount": 0, "rxPacketCount": 41, "badRxPacketCount": 0, "wrongNodeRxPacketCount": 134, "badRouteCount": 0}
+
