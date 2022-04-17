@@ -32,7 +32,6 @@ Sends the text provided to the designated station.  Text must be quoted to avoid
 Pings the designated station.  A ping response will be send back that looks like this:
 
     PING_RESP: { "node": 3, "call": "W1TKZ" }
-
 ### d \<target-address\> 
 
 Sends a request for the Station Engineering Data packet to the designated station.  The resulting data will be returned.  Here is an example of what the response looks like:
@@ -40,7 +39,6 @@ Sends a request for the Station Engineering Data packet to the designated statio
     GETSED_RESP: { "version": 37, "batteryMv": 3738, "panelMv": 0, "uptimeSeconds": 11026, "bootCount": 15, 
     "sleepCount": 0, "rxPacketCount": 33, "badRxPacketCount": 0, "wrongNodeRxPacketCount": 118, 
     "badRouteCount": 0}
-
 ### sendreset \<target-address\> \<passcode\>
 
 Sends a reboot request to the designated station.
