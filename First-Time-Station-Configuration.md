@@ -28,7 +28,7 @@ setpasscode 291986
 ```
 setblimit 3400
 ```
-7. Setup routes for all available stations on the network.  Route through the "first hop" for stations that are not directly adjacent to yours.  Create a direct route to your own station for loopback/testing purposes.  Use the *setroute* command:
+7. Setup routes for all available stations on the network.  Route through the "first hop" for stations that are not directly adjacent to yours.  Create a direct route to your own station for loopback/testing purposes.  Use the *setroute* command for each route you need:
 ```
 setroute 1 5
 setroute 3 5
