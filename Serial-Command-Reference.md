@@ -29,7 +29,9 @@ Sends the text provided to the designated station.  Text must be quoted to avoid
 
 ### p \<target-address> 
 
-Pings the designated station.  A ping response will be send back.
+Pings the designated station.  A ping response will be send back that looks like this:
+
+    PING_RESP: { "node": 3, "call": "W1TKZ" }
 
 ### d \<target-address\> 
 
