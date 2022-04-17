@@ -61,11 +61,11 @@ Sends a request to get a routing table entry from the target node.
 
 Returns information about the station, including engineering data.
 
-### boot
+### reset
 
 Tells the station to reboot.
 
-### bootradio 
+### resetradio 
 
 Resets the radio module.
 
