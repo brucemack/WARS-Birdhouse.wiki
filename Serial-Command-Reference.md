@@ -17,7 +17,7 @@ Configures the security passcode of the station.  Used to manage security on pri
 Configures the lower-limit of the battery voltage. When the station operates below this limit it will 
 put itself to sleep to avoid damaging the battery.
 
-## factoryreset 
+### factoryreset 
 
 Erases all configuration information and returns the station to its original "factory" state.
 
