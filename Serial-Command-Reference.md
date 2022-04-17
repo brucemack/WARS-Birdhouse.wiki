@@ -17,6 +17,10 @@ Configures the security passcode of the station.  Used to manage security on pri
 Configures the lower-limit of the battery voltage. When the station operates below this limit it will 
 put itself to sleep to avoid damaging the battery.
 
+## factoryreset 
+
+Erases all configuration information and returns the station to its original "factory" state.
+
 ## Communicating With Other Stations
 
 ### t \<target-address\> "\<text>\"
@@ -51,5 +55,32 @@ Sends a request to update the routing table of the target node.
 
 Sends a request to get a routing table entry from the target node.  
 
+## Miscellaneous Commands
 
+### info 
 
+Returns information about the station, including engineering data.
+
+### boot
+
+Tells the station to reboot.
+
+### bootradio 
+
+Resets the radio module.
+
+### resetcounters
+
+Resets all internal diagnostic counters.
+
+### sleep <seconds>
+
+Puts the station to sleep for the designated number of sections.  Useful for WDT testing.
+
+### print "\<text-message\>"
+
+Display the text message.
+
+### rem "\<text-message\>"
+
+Does nothing, useful for putting comments in the log.
