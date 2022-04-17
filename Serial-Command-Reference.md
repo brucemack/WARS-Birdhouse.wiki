@@ -19,23 +19,15 @@ put itself to sleep to avoid damaging the battery.
 
 ## Communicating With Other Stations
 
-### send \<numeric-address\> "\<text>\"
+### t \<target-address\> "\<text>\"
 
 Sends the text provided to the designated station.  Text must be quoted to avoid ambiguities with spaces.
 
-### t \<target-address\> "\<text>\"
-
-Same as above, a short abbreviation to save typing.
-
-### sendping \<numeric-address\> 
+### p \<target-address> 
 
 Pings the designated station.  A ping response will be send back.
 
-### p \<target-address> 
-
-Same as above, a short abbreviation to save typing.
-
-### sendedr \<target-address\> 
+### d \<target-address\> 
 
 Sends a request for the Station Engineering Data packet to the designated station.  The resulting data will be returned.  Here is an example of what the response looks like:
 
@@ -53,7 +45,11 @@ Sends a diagnostic counter reset request to the designated station.
 
 ### sendsetroute \<target-address\> \<destination-address\> \<next-hop-address\> \<passcode\>
 
+Sends a request to update the routing table of the target node.  
 
+### sendgetroute \<target-address\> \<destination-address\>
+
+Sends a request to get a routing table entry from the target node.  
 
 
 
