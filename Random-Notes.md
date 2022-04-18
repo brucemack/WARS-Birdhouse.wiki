@@ -15,9 +15,16 @@ p 5
 sendedr 5
 > GETSED_RESP: { "node": 3, "version": 37, "batteryMv": 3735, "panelMv": 3316, "uptimeSeconds": 129688, "bootCount": 15, "sleepCount": 0, "rxPacketCount": 84, "badRxPacketCount": 0, "wrongNodeRxPacketCount": 197, "badRouteCount": 0}
 
+2022-04-18 10:19 Node 3 and 5:
 
+(Node 3 didn't power up until approximately 10:00 AM)
 
-
+```
+> d 5
+> GETSED_RESP: { "node": 5, "version": 40, "batteryMv": 3934, "panelMv": 4742, "uptimeSeconds": 58839, "bootCount": 27, "sleepCount": 0, "rxPacketCount": 31, "badRxPacketCount": 0, "badRouteCount": 0, "lastHopRssi": -131}
+d 3
+> GETSED_RESP: { "node": 3, "version": 39, "batteryMv": 3436, "panelMv": 3016, "uptimeSeconds": 1346, "bootCount": 36, "sleepCount": 10, "rxPacketCount": 25, "badRxPacketCount": 0, "badRouteCount": 0, "lastHopRssi": -69}
+```
 
 Setting up a simple web server:
 
