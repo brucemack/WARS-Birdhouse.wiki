@@ -25,5 +25,8 @@ Setting up a simple web server:
     sudo yum install -y nc
     while : ; do ( echo -ne "HTTP/1.1 200 OK\r\n" ; cat index.html; ) | nc -l 8080 ; done
 
+# Todo
 
+- Hourly ping to node 1
+- Experimentation with deep sleep wakeup on RxDone
    
