@@ -16,7 +16,7 @@ factoryreset
 ```
 setaddr 7
 ```
-4. Configure your FCC-issued callsign.  Use the *setcall* command:
+4. Configure your FCC-issued callsign.  The station will not operate without a valid callsign.  Use the *setcall* command:
 ```
 setcall WA3ITR
 ```
