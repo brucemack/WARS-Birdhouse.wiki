@@ -26,6 +26,14 @@ d 3
 > GETSED_RESP: { "node": 3, "version": 39, "batteryMv": 3436, "panelMv": 3016, "uptimeSeconds": 1346, "bootCount": 36, "sleepCount": 10, "rxPacketCount": 25, "badRxPacketCount": 0, "badRouteCount": 0, "lastHopRssi": -69}
 ```
 
+4/18 12:10 PM after Node 3 feedline re-soldered
+```
+> d 5
+> GETSED_RESP: { "node": 5, "version": 40, "batteryMv": 3892, "panelMv": 4998, "uptimeSeconds": 65481, "bootCount": 27, "sleepCount": 0, "rxPacketCount": 72, "badRxPacketCount": 0, "badRouteCount": 0, "lastHopRssi": -130}
+d 3
+> GETSED_RESP: { "node": 3, "version": 45, "batteryMv": 3530, "panelMv": 3079, "uptimeSeconds": 1214, "bootCount": 45, "sleepCount": 10, "rxPacketCount": 82, "badRxPacketCount": 0, "badRouteCount": 0, "lastHopRssi": -72}
+```
+
 Setting up a simple web server:
 
     ssh -i Birdhouse-2022-04-16.pem ec2-user@logger.lora-birdhouse.net
