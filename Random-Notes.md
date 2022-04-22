@@ -1,5 +1,9 @@
 Commercial antenna suggested by Dom: https://www.diamondantenna.net/bc920.html
 
+# SEMTECH Radios
+
+- SX1262 vs SX1276? The operating frequency is selected more, the SX1262 can be customized to 150~960HMZ, and the SX1276 is only available in 868/915 MHz. The SX1262 also uses a high-precision TCXO crystal oscillator to provide more precise and stable control during the operation of the wireless module.
+
 # STM32L1xx Series
 
 - JLC: STM32L151C8T6
