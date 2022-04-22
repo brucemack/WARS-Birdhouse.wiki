@@ -2,6 +2,7 @@ Commercial antenna suggested by Dom: https://www.diamondantenna.net/bc920.html
 
 # STM32L1xx Series
 
+- JLC: STM32L151C8T6
 - https://datasheet.lcsc.com/lcsc/1810251030_STMicroelectronics-STM32L151C8T6_C9861.pdf
 - https://www.st.com/resource/en/application_note/cd00273528-getting-started-with-stm32l1xxx-hardware-development-stmicroelectronics.pdf
 - https://www.st.com/resource/en/reference_manual/cd00240193-stm32l100xx-stm32l151xx-stm32l152xx-and-stm32l162xx-advanced-arm-based-32-bit-mcus-stmicroelectronics.pdf
