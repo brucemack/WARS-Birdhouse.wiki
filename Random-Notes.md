@@ -7,6 +7,10 @@ Commercial antenna suggested by Dom: https://www.diamondantenna.net/bc920.html
 - https://www.st.com/resource/en/application_note/cd00273528-getting-started-with-stm32l1xxx-hardware-development-stmicroelectronics.pdf
 - https://www.st.com/resource/en/reference_manual/cd00240193-stm32l100xx-stm32l151xx-stm32l152xx-and-stm32l162xx-advanced-arm-based-32-bit-mcus-stmicroelectronics.pdf
 
+SWD - PA13=SWDIO, PA14=SWCLK
+BOOT0 
+Pull-Down 100nF on NRST
+
 2022-04-16 08:27 Node 3
 
 > GETSED_RESP: { "version": 37, "batteryMv": 3411, "panelMv": 3881, "uptimeSeconds": 232, "bootCount": 21, "sleepCount": 3, "rxPacketCount": 3, "badRxPacketCount": 0, "wrongNodeRxPacketCount": 0, "badRouteCount": 0}
