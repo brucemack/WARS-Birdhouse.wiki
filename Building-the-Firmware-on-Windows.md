@@ -40,7 +40,7 @@ Use these instructions when a small update has been made to the firmware and you
 
 2. Open a command window and switch into your Arduino sketch directory.  Typically something like this:
 
-        cd c:\Users\<USER>\Documents\Arduino
+        cd c:\Users\<USER>\Documents\Arduino\WARS-Birdhouse
 
 3. Use the git pull command to pull the latest changes:
 
