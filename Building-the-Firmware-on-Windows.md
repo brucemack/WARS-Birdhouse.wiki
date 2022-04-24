@@ -31,3 +31,21 @@ Make sure these settings are chosen under the Tools menu:
 * Port: (Whatever COM port your development board appears as.  Use the Windows Device Manager if you aren't sure which one.)
 
 Now you should be able to compile and install the firmware.
+
+# Incremental Updates
+
+Use these instructions when a small update has been made to the firmware and you want to install it on your station.
+
+1. Close your Arduino IDE.
+
+2. Open a command window and switch into your Arduino sketch directory.  Typically something like this:
+
+        cd c:\Users\<USER>\Documents\Arduino
+
+3. Use the git pull command to pull the latest changes:
+
+        git pull
+
+4. Restart the Arduino IDE and open the station.ini project.
+
+5. Build and install the firmware.
