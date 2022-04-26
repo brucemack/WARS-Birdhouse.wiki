@@ -1,6 +1,7 @@
-Make sure you have the latest Arduino IDE installed.  All testing has been
+Make sure you have the latest stable Arduino IDE installed.  All testing has been
 done using version 1.8.19.  Raising build problems when running older 
-versions of the IDE is strongly discouraged.
+versions of the IDE is strongly discouraged.  We have not yet tested using the 
+2.0 release candidate.
 
 Make sure you have the Git client installed on your computer.  This will 
 be needed by anyone who is contributing changes to the code base.  Here is 
