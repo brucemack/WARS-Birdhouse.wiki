@@ -1,3 +1,25 @@
+# Station 7 Initial State
+WRN: TX queue full
+WRN: TX queue full
+WRN: TX queue full
+WRN: TX queue full
+WRN: TX queue full
+WRN: TX queue full
+WRN: TX queue full
+WRN: TX queue full
+WRN: TX queue full
+WRN: TX queue full
+WRN: TX queue full
+WRN: TX queue full
+WRN: TX queue full
+WRN: TX queue full
+WRN: TX timeout 1
+info
+INFO: { "node": 7, "call": "WA3ITR", "version": 46, "blimit": 0, "batteryMv": 238, "panelMv": 0, "bootCount": 25, "sleepCount": 0, "logLevel": 1, "commandMode": 0, "routes": [[1, 5], [3, 5], [5, 5], [7, 7]]}
+> 
+
+
+
 Commercial antenna suggested by Dom: https://www.diamondantenna.net/bc920.html
 
 # SEMTECH Radios
